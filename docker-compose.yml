@@ -1,0 +1,21 @@
+version: '3.8'
+services:
+  visionaid:
+    build: .
+    ports:
+      - "8501:8501" # Nếu bị lỗi port, bạn có thể đổi thành "8502:8501"
+    volumes:
+      - ./models:/app/models
+      - ./dataset:/app/dataset
+      - ./runs:/app/runs
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: always
+
+  label-studio:
+    image: heartexlabs/label-studio:latest
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./label-studio-data:/label-studio/data
+    restart: always

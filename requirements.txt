@@ -1,0 +1,10 @@
+ultralytics
+streamlit
+opencv-python-headless
+pillow
+fastapi
+uvicorn
+python-multipart
+numpy
+requests
+icrawler

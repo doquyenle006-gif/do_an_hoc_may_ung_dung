@@ -1,0 +1,101 @@
+/* VisionAid Professional Theme */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+
+:root {
+    --primary-glow: conic-gradient(from 180deg at 50% 50%, #16abff33 0deg, #0885ff33 55deg, #54d6ff33 120deg, #0071ff33 160deg, transparent 360deg);
+    --main-bg: #0a0c10;
+}
+
+body {
+    background-color: var(--main-bg);
+    font-family: 'Inter', sans-serif;
+    color: #e2e8f0;
+}
+
+.logo-text {
+    background: linear-gradient(90deg, #00d2ff 0%, #3a7bd5 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800;
+    font-size: 3rem !important;
+    letter-spacing: -1px;
+    margin-bottom: 0;
+}
+
+.sidebar-icon {
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: #00d2ff;
+    margin-bottom: 20px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid rgba(0, 210, 255, 0.3);
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    border-radius: 16px;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    transition: all 0.3s ease;
+}
+
+.glass-card:hover {
+    border-color: rgba(0, 210, 255, 0.4);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.8);
+}
+
+.pipeline-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 0;
+    position: relative;
+}
+
+.pipeline-step {
+    text-align: center;
+    z-index: 2;
+    flex: 1;
+}
+
+.step-number {
+    width: 35px;
+    height: 35px;
+    background: #1e293b;
+    border: 2px solid #334155;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 10px;
+    font-weight: 600;
+    font-size: 0.8rem;
+}
+
+.active .step-number {
+    background: #00d2ff;
+    border-color: #00d2ff;
+    box-shadow: 0 0 15px rgba(0, 210, 255, 0.5);
+}
+
+.detection-label {
+    display: flex;
+    justify-content: space-between;
+    background: rgba(0, 210, 255, 0.1);
+    border-left: 3px solid #00d2ff;
+    padding: 8px 12px;
+    margin: 5px 0;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.sub-text {
+    color: #94a3b8;
+    font-size: 1.1rem;
+    margin-top: -10px;
+    margin-bottom: 2rem;
+    font-weight: 400;
+}
